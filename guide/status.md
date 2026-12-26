@@ -3,8 +3,8 @@
 ![Windows running on LG G8X ThinQ + LG DualScreen G8X ThinQ](https://raw.githubusercontent.com/n00b69/woa-mh2lm/refs/heads/main/mh2lm+dualscreen.png)
 
 - Device: **LG G8X ThinQ (mh2lm)**
-- Current **Driver** version: v2612.26
-- Current **UEFI** version: v2612.26
+- Current **Driver** version: v2612.25
+- Current **UEFI** version: v2612.25
 
 
 # Simple status
