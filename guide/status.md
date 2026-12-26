@@ -1,8 +1,10 @@
 # Project status
 
+![Windows running on LG G8X ThinQ + LG DualScreen G8X ThinQ](https://raw.githubusercontent.com/n00b69/woa-mh2lm/refs/heads/main/mh2lm+dualscreen.png)
+
 - Device: **LG G8X ThinQ (mh2lm)**
-- Current **Driver** version: v2612.24
-- Current **UEFI** version: v2612.24
+- Current **Driver** version: v2612.26
+- Current **UEFI** version: v2612.26
 
 
 # Simple status
@@ -20,7 +22,7 @@
 | 💾 SD card                 | Windows cannot be installed on an SD card, but SD cards work in Windows | ✅            |
 | 🔵 Bluetooth           |                                                 | ✅            |
 | 🌐 Wi-Fi                |                                                 | ✅            |
-| 📶 Cellular services       | SIM card must be in SIM1, calling does not work             | ✅            |
+| 📶 Cellular services       | SIM card must be in SIM1, calling and SMS does not work             | ✅            |
 | ⌨️ Side buttons        |                                                 | ✅            |
 | 🖊 Accessories        |                           | ✅            |
 | 🛡️ Security                 | Partial                                    | ⚠️            |
@@ -39,9 +41,10 @@
 | Feature                | Notes                                       | Status         |
 |------------------------|---------------------------------------------|----------------|
 | 🔉 Bottom speaker       |                                             | ✅            |
-| 🔉 Top speaker    |                                             | ✅            |
+| 🔉 Top speaker              |                                             | ✅            |
 | 🎧 3.5mm headphone jack |                                             | ✅            |
-| 🎙️ Internal top mic    |                                             | ✅            |
+| 🎧 Hi-Fi Quad DAC        |                                             | ✅            |
+| 🎙️ Internal top mic       |                                             | ✅            |
 | 🎙️ Internal bottom mic |                                             | ✅            |
 
 
@@ -49,6 +52,7 @@
 
 | Feature                | Notes                               | Status         |
 |------------------------|-------------------------------------|----------------|
+| ✨ Multi-core support  |                        | ✅            |
 | 🔆 Brightness control  |                        | ✅            |
 | 🎆 x64 emulation      |  Only in Windows 11                          | ✅            |
 
@@ -57,7 +61,7 @@
 
 | Feature                         | Notes                                                            | Status         |
 |---------------------------------|------------------------------------------------------------------|----------------|
-| 🪵 USB-Fn (Charging & MTP)   | The MTP connection takes 10+ minutes to be recognized by the target machine                                                     | ✅            |
+| 🪵 USB-Fn (Charging & MTP)   | The MTP connection takes 10+ minutes to be recognized by the target machine                 | ✅            |
 | 🪵 USB-Host (OTG)              |               | ✅            |
 | 🔌 Charging (USB)             |                           | ✅            |
 | 🔌 Charging (Wireless)             |                           | ✅            |
@@ -71,9 +75,8 @@
 | 📶 Cellular data (2G)   | SIM card must be in SIM1, unsupported in some regions      | ✅            |
 | 📶 Cellular data (3G)   | SIM card must be in SIM1, unsupported in some regions      | ✅            |
 | 📶 Cellular data (4G)   | SIM card must be in SIM1                    | ✅            |
-| 📶 Cellular data (5G)   | SIM card must be in SIM1                    | ⚠️            |
-| 📞 Cellular calls      |                                                 | ❌            |
-| 💬 SMS                 | SIM card must be in SIM1                    | ❌            |
+| 📞 Cellular calls           |                   | ❌            |
+| 💬 SMS                          |                   | ❌            |
 
 
 ## 🌐 Wi-Fi
@@ -81,17 +84,16 @@
 | Feature                | Notes                               | Status         |
 |------------------------|-------------------------------------|----------------|
 | 🌐 Wi-Fi (2.4 Ghz)   |                             | ✅            |
-| 🌐 Wi-Fi (5 Ghz)     |                             | ✅            |
-| 🌐 Wi-Fi (6 Ghz)     |                             | ❌            |
-| 📡 Wi-Fi Direct      |                             | ✅            |
-| 🖥 Miracast           |                            | ✅            |
+| 🌐 Wi-Fi (5 Ghz)      |                             | ✅            |
+| 📡 Wi-Fi Direct        |                             | ✅            |
+| 🖥 Miracast             |                             | ✅            |
 
 
 ## ⌨️ Side buttons
 
 | Feature                | Notes                                       | Status         |
 |------------------------|---------------------------------------------|----------------|
-| ⌨️ Volume up button       |                                                 | ✅            |
+| ⌨️ Volume up button       | Volume up + power to take a screenshot does not work when DualScreen is connected      | ✅            |
 | ⌨️ Volume down button  |                                                 | ✅            |
 | ⌨️ Power button               |                                                 | ✅            |
 | ⌨️ Assistant button         | Opens the start menu         | ✅            |
@@ -102,6 +104,7 @@
 | Feature                | Notes                                       | Status         |
 |------------------------|---------------------------------------------|----------------|
 | 🗺 DualScreen                 |                                                 | ✅            |
+| 🗺 DualScreen cover display  |                                       | ✅            |
 | 💻 Smart Cover Mode           | Puts device to sleep when DualScreen is closed      | ✅            |
 
 
@@ -129,12 +132,15 @@
 | 🏷️ NFC                 |                                                 | ❌            |
 
 
-## 🔦 Flashlight
+## 📸 Camera
 
 | Feature                | Notes                                       | Status         |
 |------------------------|---------------------------------------------|----------------|
-| 🔦 Flashlight          | Accessible only from the Windows Camera app         | ⚠️            |
-| 📸 Camera flash          |                | ✅            |
+| 🔦 Flashlight    | Accessible only from the Windows Camera app         | ⚠️            |
+| 📸 Camera flash                    |                | ✅            |
+| 📸 Main back camera           |                | ✅            |
+| 📸 Ultrawide back camera   |                | ✅            |
+| 📸 Front camera                    |                | ✅            |
 
 
 
